@@ -13,7 +13,7 @@ print(name)
 
 
 
-"""# Introduction to Jupiter
+"""# Introduction to Jupyter
 <p>This project demonstrates how to create a Jupyter Notebook, define a Python variable, and print its value using Google Colab.</p>
 """
 
